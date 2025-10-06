@@ -6,4 +6,4 @@ nav:
   - Music: music.md
   - About: about.md
 theme:
-  name: materials
+  name: material
