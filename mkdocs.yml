@@ -1,6 +1,9 @@
 site_name: Mryuans' High halls
 nav:
   - Home: index.md
+  - Blog: blog.md
+  - Class: class.md
+  - Music: music.md
   - About: about.md
 theme:
-  name: readthedocs
+  name: materials

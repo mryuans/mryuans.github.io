@@ -1,17 +1,20 @@
-# Welcome to MkDocs
+# Welcome to mryuans' High Halls
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+*个人网站，更新随缘 ——2025.10.6*
 
-## Commands
+## Class documents 
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+[关于本人上过的一些课程](https://mryuans.github.io/class/)
 
-## Project layout
+## Blog sets
 
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+[一些博客](https://mryuans.github.io/blog/)
+
+## Music things
+
+[一些和音乐有关的玩意](https://mryuans.github.io/music/)
+
+## About
+
+[参考页面](https://mryuans.github.io/about/)
+
