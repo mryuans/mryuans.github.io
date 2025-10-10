@@ -6,9 +6,27 @@
 
 [关于本人上过的一些课程](https://mryuans.github.io/class/)
 
-## Blog sets
+## Blogs
 
-[一些博客](https://mryuans.github.io/blog/)
+一些活动记录和知识记录
+
+#### WebSecurity Academey
+
+- ##### [SSRF](websecurity/ssrf.md)
+
+- ##### SQL
+
+- ##### XXE
+
+- ##### XSS
+
+#### manimgl notes
+
+- ##### [Introduce](manimgl/introduce.md)
+
+- [Mobject(and VMobject)](manimgl/mobject_class_rewrite.md)
+
+
 
 ## Music things
 

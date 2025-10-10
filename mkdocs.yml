@@ -1,9 +1,22 @@
 site_name: Mryuans' High halls
 nav:
   - Home: index.md
-  - Blog: blog.md
-  - Class: class.md
-  - Music: music.md
+  - Blog:
+    - WebSecurity:
+      - 'SSRF': 'websecurity/ssrf.md'
+    - manimgl note:
+      - 'Introduction': 'manimgl/introduce.md'
+      - 'mobject': 'manimgl/mobject_class_rewrite.md'
+  # - Class: class.md
+  # - Music: music.md
   - About: about.md
 theme:
   name: material
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - admonition
+  - pymdownx.details
